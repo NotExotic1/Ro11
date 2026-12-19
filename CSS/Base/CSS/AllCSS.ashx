@@ -3,7 +3,7 @@ body {
 	margin: 0;
 	text-transform: none;
 	text-decoration: none;
-	background: #F8FCFF url(http://www.roblox.com/images/bg_gradient.jpg) repeat-x;
+	background: #F8FCFF url(/images/bg_gradient.jpg) repeat-x;
 }
 
 a {
@@ -198,7 +198,7 @@ input.Text {
 }
 
 #Banner #AuthenticationButton a {
-	background: url("http://www.roblox.com/images/cssthemes/base/btn_blue.png") repeat-x scroll 0 0 transparent;
+	background: url("/images/cssthemes/base/btn_blue.png") repeat-x scroll 0 0 transparent;
 		background-position: 0 0;
 		font-weight: bold;
 		color: White;
@@ -1256,7 +1256,7 @@ t.menu ul ul a.catalog_navdrop:visited {
 
 .bc_iconset,
 #BuildersClubContainer div.icons {
-	background-image: url(http://www.roblox.com/images/bc_page_icon_sprites.png?v=2);
+	background-image: url(/images/bc_page_icon_sprites.png?v=2);
 	background-repeat: no-repeat;
 			width: 32px;
 			display: inline-block;
@@ -1531,7 +1531,7 @@ t.menu ul ul a.catalog_navdrop:visited {
 
 .AlertSpace .icons,
 .AlertSpace .icons a {
-	background-image: url(http://www.roblox.com/images/master_page_image_sprites.png?v=1202010);
+	background-image: url(/images/master_page_image_sprites.png?v=1202010);
 	background-repeat: no-repeat;
 			display: inline-block;
 			vertical-align: middle;
@@ -1578,7 +1578,7 @@ t.menu ul ul a.catalog_navdrop:visited {
 
 .OldAlertSpace .icons,
 .OldAlertSpace .icons a {
-	background-image: url(http://www.roblox.com/images/master_page_image_sprites.png?v=1202010);
+	background-image: url(/images/master_page_image_sprites.png?v=1202010);
 	background-repeat: no-repeat;
 			display: inline-block;
 			vertical-align: middle;
@@ -2397,7 +2397,7 @@ div.blinkonheader {
 }
 
 div.blinkoffheader {
-	background-image: url('http://www.roblox.com/images/chat/HeaderBarRepeat1x1.jpg');
+	background-image: url('/images/chat/HeaderBarRepeat1x1.jpg');
 }
 
 div.blinkonheader {
@@ -2436,7 +2436,7 @@ span.friend_dock_onlinestatus {
 	margin-left: 16px;
 	width: 16px;
 	height: 16px;
-	background-image: url(http://www.roblox.com/images/online.png);
+	background-image: url(/images/online.png);
 	background-repeat: no-repeat;
 }
 
@@ -2445,7 +2445,7 @@ span.friend_dock_offlinestatus {
 	margin-left: 16px;
 	width: 16px;
 	height: 16px;
-	background-image: url(http://www.roblox.com/images/offline.png);
+	background-image: url(/images/offline.png);
 	background-repeat: no-repeat;
 }
 
@@ -2455,7 +2455,7 @@ div.friend_dock_onlinestatus {
 	margin-left: 5px;
 	width: 16px;
 	height: 16px;
-	background-image: url(http://www.roblox.com/images/online.png);
+	background-image: url(/images/online.png);
 	background-repeat: no-repeat;
 }
 
@@ -2465,7 +2465,7 @@ div.friend_dock_offlinestatus {
 	margin-left: 5px;
 	width: 16px;
 	height: 16px;
-	background-image: url(http://www.roblox.com/images/offline.png);
+	background-image: url(/images/offline.png);
 	background-repeat: no-repeat;
 }
 
@@ -2475,7 +2475,7 @@ div.friend_dock_newmessage {
 	margin-left: 42px;
 	width: 16px;
 	height: 16px;
-	background-image: url(http://www.roblox.com/images/newmessage.png);
+	background-image: url(/images/newmessage.png);
 	background-repeat: no-repeat;
 }
 
@@ -2990,7 +2990,7 @@ div#statusbar {
 
 .tab_white19h,
 .tab_white19hselected {
-	background: transparent url('http://www.roblox.com/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
+	background: transparent url('/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
 		color: #444;
 		display: block;
 		float: left;
@@ -3004,7 +3004,7 @@ div#statusbar {
 
 .tab_white19h span,
 .tab_white19hselected span {
-	background: transparent url('http://www.roblox.com/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
+	background: transparent url('/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
 		display: block;
 		height: 15px;
 		padding: 2px 15px 2px 7px;
@@ -3033,11 +3033,11 @@ div#statusbar {
 }
 
 .tab_white19h_flash {
-	background: transparent url('http://www.roblox.com/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
+	background: transparent url('/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
 }
 
 .tab_white19h_flash span {
-	background: transparent url('http://www.roblox.com/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
+	background: transparent url('/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
 		color: White;
 }
 
