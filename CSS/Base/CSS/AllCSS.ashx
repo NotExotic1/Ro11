@@ -3,7 +3,7 @@ body {
     margin: 0;
     text-transform: none;
     text-decoration: none;
-    background: #F8FCFF url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg_gradient.jpg) repeat-x;
+    background: #F8FCFF url(https://ro11.nexusxv.com/images/bg_gradient.jpg) repeat-x;
 }
 
 a {
@@ -130,7 +130,7 @@ input.Text {
 }
 
 #Banner {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/WoodBanner.png);
+    background-image: url(https://ro11.nexusxv.com/images/WoodBanner.png);
     background-repeat: no-repeat;
     height: 72px;
     text-align: center;
@@ -204,7 +204,7 @@ input.Text {
 }
 
 #MasterContainer {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg_clouds.jpg) no-repeat scroll center top;
+    background: transparent url(https://ro11.nexusxv.com/images/bg_clouds.jpg) no-repeat scroll center top;
     width: 100%;
     overflow: auto;
 }
@@ -609,7 +609,7 @@ a.BannerText:hover {
 }
 
 .Exclamation {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Icons/exclamation.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/Icons/exclamation.png) no-repeat;
     height: 16px;
     width: 16px;
     float: left;
@@ -806,7 +806,7 @@ a.BannerText:hover {
 body {
     margin: 0;
     padding: 0;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/bkg.jpg) top center repeat-x #000444;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/bkg.jpg) top center repeat-x #000444;
     font-family: Arial,Helvetica,sans-serif;
     color: black;
     font-size: 12px;
@@ -852,7 +852,7 @@ a img {
     padding: 0;
     width: 900px;
     height: 225px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_03.jpg) repeat scroll 0 0 transparent;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_03.jpg) repeat scroll 0 0 transparent;
     background-position: 0 0;
     background-repeat: no-repeat;
     z-index: 6;
@@ -893,12 +893,12 @@ a img {
     font-weight: normal;
     color: Black;
     float: left;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t1.png) no-repeat left top;
     padding: 0 0 0 2px;
 }
 
 #Banner #Authentication #AuthenticationBannerSpan {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;
     display: block;
     height: 28px;
     padding: 6px 10px 0;
@@ -906,7 +906,7 @@ a img {
 
 #Banner #Authentication a {
     height: 18px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;
     background-position: 0 0;
     margin: 0 5px;
     font-weight: bold;
@@ -938,7 +938,7 @@ a img {
 }
 
 .favorited,.notFavorited {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/favoriteStar_20h.png) no-repeat 0 -20px;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/favoriteStar_20h.png) no-repeat 0 -20px;
     width: 21px;
     height: 20px;
     margin: 0;
@@ -1133,7 +1133,7 @@ a img {
 }
 
 .catalog_nav a,.catalog_nav a:visited {
-    background: #b9cee5 url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tabmiddle.png) repeat-x;
+    background: #b9cee5 url(https://ro11.nexusxv.com/images/tabmiddle.png) repeat-x;
     display: block;
     padding: 5px;
     margin-right: 4px;
@@ -1145,7 +1145,7 @@ a img {
 
 .catalog_nav .catalog_navselected {
     display: block;
-    background: #6E99C9 url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tabmiddleselected.png) repeat-x;
+    background: #6E99C9 url(https://ro11.nexusxv.com/images/tabmiddleselected.png) repeat-x;
     padding: 5px 10px;
     margin-right: 4px;
     font-size: 14px;
@@ -1202,7 +1202,7 @@ a img {
 
 .catalog_nav a:hover {
     text-decoration: none;
-    background: #6E99C9 url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tabmiddleselected.png) repeat-x;
+    background: #6E99C9 url(https://ro11.nexusxv.com/images/tabmiddleselected.png) repeat-x;
 }
 
 .catalog_nav ul ul a:hover {
@@ -1246,7 +1246,7 @@ a img {
     float: left;
     font-size: 16px;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/step1.png) no-repeat 0;
+    background: url(https://ro11.nexusxv.com/images/step1.png) no-repeat 0;
     line-height: 32px;
     padding-left: 32px;
 }
@@ -1255,7 +1255,7 @@ a img {
     float: left;
     font-size: 16px;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/step2.png) no-repeat 0;
+    background: url(https://ro11.nexusxv.com/images/step2.png) no-repeat 0;
     line-height: 32px;
     padding-left: 32px;
 }
@@ -1264,7 +1264,7 @@ a img {
     float: left;
     font-size: 16px;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/step3.png) no-repeat 0;
+    background: url(https://ro11.nexusxv.com/images/step3.png) no-repeat 0;
     line-height: 32px;
     padding-left: 32px;
 }
@@ -1272,7 +1272,7 @@ a img {
 .CatalogOptions {
     float: left;
     padding: 20px;
-    background: #8bc2ff url(/web/20110828182358im_/https://ro11.nexusxv.com/images/catalog_options_back.png) repeat-x;
+    background: #8bc2ff url(https://ro11.nexusxv.com/images/catalog_options_back.png) repeat-x;
     border: 0;
     margin-bottom: 0;
     display: none;
@@ -1304,7 +1304,7 @@ a img {
 }
 
 .CatalogOptionsHelp ul li a {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/smallmetallicbutton.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/smallmetallicbutton.png) repeat-x;
     border: 2px solid transparent;
     padding: 3px;
     font-size: 12px;
@@ -1320,7 +1320,7 @@ a img {
 }
 
 .bc_iconset,#BuildersClubContainer div.icons {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bc_page_icon_sprites.png);
+    background-image: url(https://ro11.nexusxv.com/images/bc_page_icon_sprites.png);
     background-repeat: no-repeat;
     width: 32px;
     display: inline-block;
@@ -1383,7 +1383,7 @@ a img {
 }
 
 #BuildersClubContainer div.upgrades_enabled {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/buybc/bc_sprites_math_enabled.png);
+    background-image: url(https://ro11.nexusxv.com/images/buybc/bc_sprites_math_enabled.png);
     background-repeat: no-repeat;
     display: inline-block;
     height: 95px;
@@ -1391,7 +1391,7 @@ a img {
 }
 
 #BuildersClubContainer div.upgrades_disabled {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/buybc/bc_sprites_math_disabled.png);
+    background-image: url(https://ro11.nexusxv.com/images/buybc/bc_sprites_math_disabled.png);
     background-repeat: no-repeat;
     display: inline-block;
     height: 95px;
@@ -1447,21 +1447,21 @@ a img {
 }
 
 #BuildersClubContainer .bctotbcconversion {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/BuyBC/bc_lifetime_tbc_lifetime_discount.png);
+    background-image: url(https://ro11.nexusxv.com/images/BuyBC/bc_lifetime_tbc_lifetime_discount.png);
     background-repeat: no-repeat;
     height: 95px;
     width: 128px;
 }
 
 #BuildersClubContainer .bctoobcconversion {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/BuyBC/bc_lifetime_obc_lifetime_discount.png);
+    background-image: url(https://ro11.nexusxv.com/images/BuyBC/bc_lifetime_obc_lifetime_discount.png);
     background-repeat: no-repeat;
     height: 95px;
     width: 128px;
 }
 
 #BuildersClubContainer .tbctoobcconversion {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/BuyBC/tbc_lifetime_obc_lifetime_discount.png);
+    background-image: url(https://ro11.nexusxv.com/images/BuyBC/tbc_lifetime_obc_lifetime_discount.png);
     background-repeat: no-repeat;
     height: 95px;
     width: 128px;
@@ -1486,7 +1486,7 @@ a img {
     -moz-background-clip: border;
     -moz-background-inline-policy: continuous;
     -moz-background-origin: padding;
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/obctip.png) no-repeat scroll 0 0;
+    background: transparent url(https://ro11.nexusxv.com/images/obctip.png) no-repeat scroll 0 0;
     display: none;
     font-style: normal;
     height: 45px;
@@ -1510,7 +1510,7 @@ a img {
 }
 
 div.icons,a.icons {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/master_page_image_sprites.png?v=1202010);
+    background-image: url(https://ro11.nexusxv.com/images/master_page_image_sprites.png?v=1202010);
     background-repeat: no-repeat;
     display: inline-block;
     vertical-align: middle;
@@ -1661,7 +1661,7 @@ a.FriendsAlertCaption {
 
 .MySetsDisplayInfo {
     padding: 10px 20px 10px 20px;
-    background: #8bc2ff url(/web/20110828182358im_/https://ro11.nexusxv.com/images/catalog_options_back.png) repeat-x;
+    background: #8bc2ff url(https://ro11.nexusxv.com/images/catalog_options_back.png) repeat-x;
     border: 0;
     margin-bottom: 0;
     overflow: hidden;
@@ -1713,7 +1713,7 @@ a.FriendsAlertCaption {
     color: #ddd;
     font-style: italic;
     font-size: 12px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/accept.png) no-repeat center left;
+    background: url(https://ro11.nexusxv.com/images/accept.png) no-repeat center left;
     background-position: 1px 0;
     padding-left: 18px;
     width: 92px;
@@ -1820,7 +1820,7 @@ a.FriendsAlertCaption {
 }
 
 .friend_dropdownbutton20 {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/friend_dropdownBtn20h.jpg);
+    background: url(https://ro11.nexusxv.com/images/friendsbar/friend_dropdownBtn20h.jpg);
     float: left;
     cursor: pointer;
     height: 20px;
@@ -1836,7 +1836,7 @@ a.FriendsAlertCaption {
     float: left;
     font-size: 20px;
     padding: 4px 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Contests/contestbutton.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/Contests/contestbutton.png) repeat-x;
     color: #FFF;
     border: 2px solid #193441;
     cursor: pointer;
@@ -1909,7 +1909,7 @@ a.contesttabselected {
 
 div.ContestBox {
     border: 2px solid #6E99C9;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Contests/contestback.png?v=2) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/Contests/contestback.png?v=2) repeat-x;
     background-color: #c5d3e3;
     float: left;
     margin-bottom: 10px;
@@ -2008,7 +2008,7 @@ div.ContestBox {
 div.cannot_vote {
     height: 30px;
     width: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Contests/not_checked_box.png);
+    background: url(https://ro11.nexusxv.com/images/Contests/not_checked_box.png);
     vertical-align: text-top;
     margin-right: 7px;
     float: left;
@@ -2017,7 +2017,7 @@ div.cannot_vote {
 div.can_vote {
     height: 30px;
     width: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Contests/checked_box.png);
+    background: url(https://ro11.nexusxv.com/images/Contests/checked_box.png);
     vertical-align: text-top;
     margin-right: 7px;
     float: left;
@@ -2181,11 +2181,11 @@ div.blinkoffheader,div.blinkonheader {
 }
 
 div.blinkoffheader {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/HeaderBarRepeat1x1.jpg');
+    background-image: url('https://ro11.nexusxv.com/images/chat/HeaderBarRepeat1x1.jpg');
 }
 
 div.blinkonheader {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/HeaderBarRepeat1x1_orange.jpg');
+    background-image: url('https://ro11.nexusxv.com/images/chat/HeaderBarRepeat1x1_orange.jpg');
 }
 
 div.friend_dock_chatbox_username {
@@ -2220,7 +2220,7 @@ span.friend_dock_onlinestatus {
     margin-left: 16px;
     width: 16px;
     height: 16px;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/online.png);
+    background-image: url(https://ro11.nexusxv.com/images/online.png);
     background-repeat: no-repeat;
 }
 
@@ -2229,7 +2229,7 @@ span.friend_dock_offlinestatus {
     margin-left: 16px;
     width: 16px;
     height: 16px;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/offline.png);
+    background-image: url(https://ro11.nexusxv.com/images/offline.png);
     background-repeat: no-repeat;
 }
 
@@ -2239,7 +2239,7 @@ div.friend_dock_onlinestatus {
     margin-left: 5px;
     width: 16px;
     height: 16px;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/online.png);
+    background-image: url(https://ro11.nexusxv.com/images/online.png);
     background-repeat: no-repeat;
 }
 
@@ -2249,7 +2249,7 @@ div.friend_dock_offlinestatus {
     margin-left: 5px;
     width: 16px;
     height: 16px;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/offline.png);
+    background-image: url(https://ro11.nexusxv.com/images/offline.png);
     background-repeat: no-repeat;
 }
 
@@ -2259,7 +2259,7 @@ div.friend_dock_newmessage {
     margin-left: 42px;
     width: 16px;
     height: 16px;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/newmessage.png);
+    background-image: url(https://ro11.nexusxv.com/images/newmessage.png);
     background-repeat: no-repeat;
 }
 
@@ -2373,7 +2373,7 @@ div#statusbar {
     bottom: 0;
     left: 0;
     height: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/chatbarback.jpg);
+    background: url(https://ro11.nexusxv.com/CSS/Base/CSS/chatbarback.jpg);
     border-left: 3px solid #E5E5E5;
     border-right: 3px solid #E5E5E5;
     font-size: 11px;
@@ -2445,7 +2445,7 @@ div#statusbar {
 }
 
 #chat_close {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/close.png);
+    background: url(https://ro11.nexusxv.com/CSS/Base/CSS/close.png);
     height: 10px;
     width: 10px;
     float: right;
@@ -2454,7 +2454,7 @@ div#statusbar {
 }
 
 #chat_mini {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/mini.png);
+    background: url(https://ro11.nexusxv.com/CSS/Base/CSS/mini.png);
     height: 10px;
     width: 10px;
     float: right;
@@ -2607,14 +2607,14 @@ div#statusbar {
 }
 
 .chat-unavailable {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/unavailable.png);
+    background: url(https://ro11.nexusxv.com/CSS/Base/CSS/unavailable.png);
     height: 15px;
     width: 15px;
     float: left;
 }
 
 .chat-available {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/available.png);
+    background: url(https://ro11.nexusxv.com/CSS/Base/CSS/available.png);
     height: 15px;
     width: 15px;
     float: left;
@@ -2739,7 +2739,7 @@ div#statusbar {
 }
 
 .followme_green19h {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/followme_19h.png');
+    background-image: url('https://ro11.nexusxv.com/images/Buttons/followme_19h.png');
     background-repeat: no-repeat;
     background-position: left top;
     height: 19px;
@@ -2754,7 +2754,7 @@ div#statusbar {
 }
 
 .followme_gray19h {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/followme_19h-gray.png');
+    background-image: url('https://ro11.nexusxv.com/images/Buttons/followme_19h-gray.png');
     background-repeat: no-repeat;
     background-position: left top;
     height: 19px;
@@ -2769,7 +2769,7 @@ div#statusbar {
 }
 
 .tab_white19h,.tab_white19hselected {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
     color: #444;
     display: block;
     float: left;
@@ -2782,7 +2782,7 @@ div#statusbar {
 }
 
 .tab_white19h span,.tab_white19hselected span {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
     display: block;
     height: 15px;
     padding: 2px 15px 2px 7px;
@@ -2808,11 +2808,11 @@ div#statusbar {
 }
 
 .tab_white19h_flash {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
 }
 
 .tab_white19h_flash span {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
     color: White;
 }
 
@@ -2829,12 +2829,12 @@ div#statusbar {
 }
 
 .InGamePopup {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/containerBkg_01.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/containerBkg_01.png);
     _overflow: hidden;
 }
 
 .voteYes {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/button_vote.jpg);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/button_vote.jpg);
     width: 24px;
     height: 23px;
     background-position: top left;
@@ -2845,7 +2845,7 @@ div#statusbar {
 }
 
 .voteNo {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/button_vote.jpg);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/button_vote.jpg);
     width: 24px;
     height: 23px;
     background-position: top right;
@@ -3040,7 +3040,7 @@ div#statusbar {
 
 @font-face {
     font-family: Delicious;
-    src: url('/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/CSS/Fonts/Delicious-Bold.otf');
+    src: url('https://ro11.nexusxv.com/CSS/Base/CSS/Fonts/Delicious-Bold.otf');
 }
 
 .adminStyle .GameGenres {
@@ -3241,7 +3241,7 @@ div#statusbar {
     display: inline;
     width: 172px;
     padding: 0 0 3px 0;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/bg_login_bottom.png) no-repeat bottom left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/bg_login_bottom.png) no-repeat bottom left;
 }
 
 .adminStyle .login_placeholder {
@@ -3257,7 +3257,7 @@ div#statusbar {
     border-left: #2a2a2a 1px solid;
     border-right: #2a2a2a 1px solid;
     border-bottom: #639ddb 1px solid;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/bg_login_header.gif) repeat-x top left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/bg_login_header.gif) repeat-x top left;
 }
 
 .adminStyle .login_header p {
@@ -3299,7 +3299,7 @@ div#statusbar {
     height: 28px;
     float: left;
     display: block;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg.gif) repeat-x;
     line-height: 26px;
     overflow: hidden;
 }
@@ -3327,7 +3327,7 @@ div#statusbar {
     height: 26px;
     float: left;
     display: block;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/nav-div.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/nav-div.gif) no-repeat;
 }
 
 .adminStyle .nav a:link,.adminStyle .nav a:visited,.adminStyle .nav a:active {
@@ -3351,12 +3351,12 @@ div#statusbar {
 
 .adminStyle .nav a:hover {
     text-decoration: underline;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg-hover.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg-hover.gif) repeat-x;
 }
 
 .adminStyle .nav a.nav_on:link,.adminStyle .nav a.nav_on:visited,.adminStyle .nav a.nav_on:active {
     text-decoration: none;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg-on.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/nav-bg-on.gif) repeat-x;
 }
 
 .adminStyle .breadcrumb {
@@ -3364,7 +3364,7 @@ div#statusbar {
     color: #000;
     margin: 8px 0 6px 7px;
     padding: 0 0 0 9px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/arrow-breadcrumb.gif) no-repeat left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/arrow-breadcrumb.gif) no-repeat left;
 }
 
 .adminStyle .breadcrumb_placeholder {
@@ -3421,42 +3421,42 @@ div#statusbar {
 
 .adminStyle .panel_header_left {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left.png) no-repeat top left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left.png) no-repeat top left;
 }
 
 .adminStyle .panel_header_left2 {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left2.png) no-repeat top left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left2.png) no-repeat top left;
 }
 
 .adminStyle .panel_header_left_white {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left-white.gif) no-repeat top left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-left-white.gif) no-repeat top left;
 }
 
 .adminStyle .rollover_header_left {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/rollover-corner-top-left.png) no-repeat top left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/rollover-corner-top-left.png) no-repeat top left;
 }
 
 .adminStyle .panel_header_right {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right.png) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right.png) no-repeat top right;
 }
 
 .adminStyle .panel_header_right2 {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right2.png) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right2.png) no-repeat top right;
 }
 
 .adminStyle .panel_header_right_white {
     height: 28px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right-white.gif) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-top-right-white.gif) no-repeat top right;
 }
 
 .adminStyle .rollover_header_right {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/rollover-corner-top-right.png) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/rollover-corner-top-right.png) no-repeat top right;
 }
 
 .adminStyle .panel_header_content {
@@ -3464,7 +3464,7 @@ div#statusbar {
     width: auto;
     height: 28px;
     margin: 0 10px 0 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg.png) repeat-x;
 }
 
 .adminStyle .panel_header_content2 {
@@ -3472,7 +3472,7 @@ div#statusbar {
     width: auto;
     height: 28px;
     margin: 0 10px 0 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg2.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg2.png) repeat-x;
 }
 
 .adminStyle .panel_header_content_white {
@@ -3480,7 +3480,7 @@ div#statusbar {
     width: auto;
     height: 28px;
     margin: 0 10px 0 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg-white.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg-white.gif) repeat-x;
 }
 
 .adminStyle .rollover_header_content {
@@ -3488,7 +3488,7 @@ div#statusbar {
     width: auto;
     height: 10px;
     margin: 0 10px 0 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg-white.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-header-bg-white.gif) repeat-x;
 }
 
 .adminStyle .panel_header_content p {
@@ -3611,22 +3611,22 @@ div#statusbar {
 
 .adminStyle .panel_footer_left {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-left.png) no-repeat left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-left.png) no-repeat left;
 }
 
 .adminStyle .panel_footer_left2 {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-left2.png) no-repeat left;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-left2.png) no-repeat left;
 }
 
 .adminStyle .panel_footer_right {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-right.png) no-repeat right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-right.png) no-repeat right;
 }
 
 .adminStyle .panel_footer_right2 {
     height: 10px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-right2.png) no-repeat right;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/panel-corner-bottom-right2.png) no-repeat right;
 }
 
 .adminStyle .panel_footer_main {
@@ -3703,18 +3703,18 @@ div#statusbar {
 
 .adminStyle .online {
     padding: 0 0 0 11px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/online_indicator_on.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/online_indicator_on.gif) no-repeat;
 }
 
 .adminStyle .offline {
     padding: 0 0 0 11px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/online_indicator_off.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/online_indicator_off.gif) no-repeat;
 }
 
 .adminStyle .footer_container {
     height: 140px;
     text-align: center;
-    background: #287241 url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/bg_footer.jpg) no-repeat center top;
+    background: #287241 url(https://ro11.nexusxv.com/CSS/Base/graphics/bg_footer.jpg) no-repeat center top;
 }
 
 .adminStyle .footer {
@@ -3784,14 +3784,14 @@ div#statusbar {
     float: left;
     width: 9px;
     height: 17px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-gray-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-gray-left.gif) no-repeat;
 }
 
 .adminStyle .button_small_gray_right {
     float: left;
     width: 9px;
     height: 17px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-gray-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-gray-right.gif) no-repeat;
 }
 
 .adminStyle .button_small_gray_content {
@@ -3833,14 +3833,14 @@ div#statusbar {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-blue-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-blue-left.gif) no-repeat;
 }
 
 .adminStyle .button_blue_right {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-blue-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-blue-right.gif) no-repeat;
 }
 
 .adminStyle .button_blue_content {
@@ -3873,14 +3873,14 @@ div#statusbar {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-black-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-black-left.gif) no-repeat;
 }
 
 .adminStyle .button_black_right {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-black-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-black-right.gif) no-repeat;
 }
 
 .adminStyle .button_black_content {
@@ -3911,14 +3911,14 @@ div#statusbar {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-light-gray-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-light-gray-left.gif) no-repeat;
 }
 
 .adminStyle .button_gray_right {
     float: left;
     width: 9px;
     height: 19px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-light-gray-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-light-gray-right.gif) no-repeat;
 }
 
 .adminStyle .button_gray_content {
@@ -3951,14 +3951,14 @@ div#statusbar {
     float: left;
     width: 16px;
     height: 38px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-left.gif) no-repeat;
 }
 
 .adminStyle .button_glossy_right {
     float: left;
     width: 20px;
     height: 38px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-right.gif) no-repeat;
 }
 
 .adminStyle .button_glossy_content {
@@ -3968,7 +3968,7 @@ div#statusbar {
     text-align: center;
     height: 29px;
     padding: 9px 12px 0 12px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-middle.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/btn-glossy-middle.gif) repeat-x;
 }
 
 .adminStyle .button_glossy_content a:link,.adminStyle .button_glossy_content a:visited,.adminStyle .button_glossy_content a:active {
@@ -4008,7 +4008,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon-fpo.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon-fpo.gif) no-repeat;
 }
 
 .adminStyle .item_hats {
@@ -4018,7 +4018,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_hats.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_hats.gif) no-repeat;
 }
 
 .adminStyle .item_backdrops {
@@ -4028,7 +4028,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_backdrops.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_backdrops.gif) no-repeat;
 }
 
 .adminStyle .item_buidlings {
@@ -4038,7 +4038,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_buildings.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_buildings.gif) no-repeat;
 }
 
 .adminStyle .item_shirts {
@@ -4048,7 +4048,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_shirts.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_shirts.gif) no-repeat;
 }
 
 .adminStyle .item_furniture {
@@ -4058,7 +4058,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_furniture.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_furniture.gif) no-repeat;
 }
 
 .adminStyle .item_all {
@@ -4068,7 +4068,7 @@ div#statusbar {
     height: 17px;
     margin: 1px 0 0 0;
     padding: 0 0 0 20px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon_all.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon_all.gif) no-repeat;
 }
 
 .adminStyle .left_col {
@@ -4087,7 +4087,7 @@ div#statusbar {
     color: #fff;
     margin: 0 0 0 -12px;
     padding: 0 0 0 12px;
-    background: #a0a0a0 url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/arrow-breadcrumb.gif) no-repeat left;
+    background: #a0a0a0 url(https://ro11.nexusxv.com/CSS/Base/graphics/arrow-breadcrumb.gif) no-repeat left;
 }
 
 .adminStyle .double_wide_col {
@@ -4360,7 +4360,7 @@ div#statusbar {
     padding: 0 0 0 12px;
     margin: 5px 0 0 0;
     text-align: right;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon-abuse.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon-abuse.gif) no-repeat;
 }
 
 .adminStyle .related_items {
@@ -4478,14 +4478,14 @@ div#statusbar {
     float: left;
     width: 6px;
     height: 25px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/tab-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/tab-left.gif) no-repeat;
 }
 
 .adminStyle .tab_on .tab_right {
     float: left;
     width: 6px;
     height: 25px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/tab-right.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/tab-right.gif) no-repeat;
 }
 
 .adminStyle .tab_off {
@@ -4575,19 +4575,19 @@ div#statusbar {
     padding: 0 0 5px 16px;
     margin: 0 0 3px 0;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon-public.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon-public.gif) no-repeat;
 }
 
 .adminStyle .icon_robux {
     padding: 0 0 0 20px;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon-robux.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon-robux.gif) no-repeat;
 }
 
 .adminStyle .icon_tix {
     padding: 0 0 4px 20px;
     font-weight: bold;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/CSS/Base/graphics/icon-tix.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/CSS/Base/graphics/icon-tix.gif) no-repeat;
 }
 
 .adminStyle .ad2 {
@@ -4814,43 +4814,43 @@ table.stats td.hed {
 }
 
 #BadgesContainer #CommunityBadges .Legend #Administrator {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Administrator-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Administrator-75x75.png?v=2);
 }
 
 #BadgesContainer #CommunityBadges .Legend #ForumModerator {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/ForumModerator-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/ForumModerator-75x75.png?v=2);
 }
 
 #BadgesContainer #CommunityBadges .Legend #ImageModerator {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/ImageModerator-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/ImageModerator-75x75.png?v=2);
 }
 
 #BadgesContainer #FriendshipBadges .Legend #Friendship {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Friendship-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Friendship-75x75.png?v=2);
 }
 
 #BadgesContainer #FriendshipBadges .Legend #Inviter {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Inviter-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Inviter-75x75.png?v=2);
 }
 
 #BadgesContainer #CombatBadges .Legend #CombatInitiation {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/CombatInitiation-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/CombatInitiation-75x75.png?v=2);
 }
 
 #BadgesContainer #CombatBadges .Legend #Warrior {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Warrior-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Warrior-75x75.png?v=2);
 }
 
 #BadgesContainer #CombatBadges .Legend #Bloxxer {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Bloxxer-75x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Bloxxer-75x75.png?v=2);
 }
 
 #BadgesContainer #VisitsBadges .Legend #Homestead {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Homestead-70x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Homestead-70x75.png?v=2);
 }
 
 #BadgesContainer #VisitsBadges .Legend #Bricksmith {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Badges/Bricksmith-54x75.png?v=2);
+    background-image: url(https://ro11.nexusxv.com/images/Badges/Bricksmith-54x75.png?v=2);
 }
 
 #BadgesContainer .AccordionHeader,#BadgesContainer .TopAccordionHeader,#BadgesContainer .BottomAccordionHeader {
@@ -5019,7 +5019,7 @@ table.stats td.hed {
 }
 
 #CatalogContainer .Selected {
-    background: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/gamesPage_filterArrow.png') no-repeat scroll 0 1px transparent;
+    background: url('https://ro11.nexusxv.com/images/gamesPage_filterArrow.png') no-repeat scroll 0 1px transparent;
 }
 
 #CatalogContainer .DisplayFilters {
@@ -5576,7 +5576,7 @@ div.AspNet-TreeView ul {
 }
 
 .DarkGradientBox {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/DarkGradientW150.png) repeat-y top left;
+    background: url(https://ro11.nexusxv.com/images/DarkGradientW150.png) repeat-y top left;
     width: 150px;
     color: White;
     position: relative;
@@ -5810,7 +5810,7 @@ div.AspNet-TreeView ul {
 }
 
 .GameFilter .SelectedFilter,.GameFilter .SelectedGenre,.GameFilter .SelectedSort {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/gamesPage_filterArrow.png) no-repeat 0 1px;
+    background: url(https://ro11.nexusxv.com/images/gamesPage_filterArrow.png) no-repeat 0 1px;
     cursor: pointer;
     padding-left: 20px;
     font-weight: normal;
@@ -5901,7 +5901,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .SearchIconButton {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/searchIcon.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/searchIcon.png) no-repeat;
     cursor: pointer;
     width: 16px;
     height: 16px;
@@ -6113,7 +6113,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 
 #Help .descriptionPanels {
     background-color: Transparent;
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/Speech Bubble 225.gif');
+    background-image: url('https://ro11.nexusxv.com/images/Speech Bubble 225.gif');
     width: 225px;
     height: 235px;
     background-repeat: no-repeat;
@@ -6167,7 +6167,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
     filter: alpha(opacity=93);
     opacity: .93;
     background-color: #eee;
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/help_gradient.png');
+    background-image: url('https://ro11.nexusxv.com/images/help_gradient.png');
     background-repeat: repeat-y;
     background-position: left top;
     width: 150px;
@@ -6219,7 +6219,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 #InboxContainer .InboxHeader {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/topNav_black.png);
+    background: url(https://ro11.nexusxv.com/images/topNav_black.png);
     border: none;
     color: #fff;
     font: 1.2em/normal Verdana,sans-serif;
@@ -6405,7 +6405,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .AddRemoveFavorite {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/favoriteStar_20h.png) no-repeat 0 -20px;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/favoriteStar_20h.png) no-repeat 0 -20px;
     margin: 0;
     display: inline-block;
     position: relative;
@@ -6940,7 +6940,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .MultiplayerVisit,.MultiplayerVisitDisabled {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Play.png);
+    background: url(https://ro11.nexusxv.com/images/Play.png);
     width: 250px;
     height: 48px;
 }
@@ -6950,7 +6950,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .SoloVisit {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/PlaySolo.png);
+    background: url(https://ro11.nexusxv.com/images/PlaySolo.png);
     width: 143px;
     height: 48px;
 }
@@ -6960,13 +6960,13 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .BuildSolo {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/BuildSolo2.png);
+    background: url(https://ro11.nexusxv.com/images/BuildSolo2.png);
     width: 143px;
     height: 48px;
 }
 
 .EditButton {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/EditMode2.png);
+    background: url(https://ro11.nexusxv.com/images/EditMode2.png);
     width: 143px;
     height: 48px;
 }
@@ -6989,35 +6989,35 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .iPublic {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/public.png);
+    background: url(https://ro11.nexusxv.com/images/public.png);
 }
 
 .iLocked {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/locked.png);
+    background: url(https://ro11.nexusxv.com/images/locked.png);
 }
 
 .iUnlocked {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/unlocked.png);
+    background: url(https://ro11.nexusxv.com/images/unlocked.png);
 }
 
 .SharedIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Shared.png);
+    background: url(https://ro11.nexusxv.com/images/Shared.png);
 }
 
 .CopyLockedIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/CopyLocked.png);
+    background: url(https://ro11.nexusxv.com/images/CopyLocked.png);
 }
 
 .AllGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Suitcase16x16.png);
+    background: url(https://ro11.nexusxv.com/images/Suitcase16x16.png);
 }
 
 .GenreGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/GenreSuitcase16x16.png);
+    background: url(https://ro11.nexusxv.com/images/GenreSuitcase16x16.png);
 }
 
 .NoGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/NoSuitcase16x16.png);
+    background: url(https://ro11.nexusxv.com/images/NoSuitcase16x16.png);
 }
 
 #BadgeStatsHeader {
@@ -7205,7 +7205,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 .GetAFreeAccount {
     width: 316px;
     height: 56px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/getAFreeAccount.png);
+    background: url(https://ro11.nexusxv.com/images/Buttons/getAFreeAccount.png);
 }
 
 .PlayAsGuest:hover {
@@ -7215,7 +7215,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 .PlayAsGuest {
     width: 316px;
     height: 56px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/playAsGuest.png);
+    background: url(https://ro11.nexusxv.com/images/Buttons/playAsGuest.png);
 }
 
 .closeBtnCircle_35h:hover {
@@ -7225,7 +7225,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 .closeBtnCircle_35h {
     width: 35px;
     height: 35px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/closeBtnCircle_35h.png);
+    background: url(https://ro11.nexusxv.com/images/Buttons/closeBtnCircle_35h.png);
 }
 
 .fblike {
@@ -7240,7 +7240,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
     margin-left: 135px;
     width: 117px;
     height: 40px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/btn-buynow.png);
+    background: url(https://ro11.nexusxv.com/images/Buttons/btn-buynow.png);
 }
 
 .btn-buynow:hover {
@@ -7252,7 +7252,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
     padding-top: 10px;
     width: 213px;
     height: 40px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/btn-continue_shopping.png);
+    background: url(https://ro11.nexusxv.com/images/Buttons/btn-continue_shopping.png);
 }
 
 .btn-continueshopping:hover {
@@ -7291,7 +7291,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .RegisterBlueButton {
-    background-image: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/Buttons/Register-blue.png");
+    background-image: url("https://ro11.nexusxv.com/images/Buttons/Register-blue.png");
     height: 20px;
     width: 92px;
 }
@@ -7903,7 +7903,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .ReportAbuse .AbuseButton a:hover {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/abuse.png") no-repeat scroll 0 2px transparent;
+    background: url("https://ro11.nexusxv.com/images/cssspecific/rbx2/abuse.png") no-repeat scroll 0 2px transparent;
     color: #F00;
 }
 
@@ -7991,7 +7991,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .partyWindow .title {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_l.gif') no-repeat left top;
     display: block;
     text-decoration: none;
     padding-left: 2px;
@@ -8001,7 +8001,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .partyWindow .title span {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_blue19h_r.gif') no-repeat right top;
     display: block;
     height: 15px;
     padding: 2px 15px 2px 7px;
@@ -8010,18 +8010,18 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .partyWindow .title_flash {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_white19h_l2.gif') no-repeat left top;
 }
 
 .partyWindow .title_flash span {
-    background: transparent url('/web/20110828182358im_/https://ro11.nexusxv.com/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
+    background: transparent url('https://ro11.nexusxv.com/images/friendsbar/tab_white19h_r2.gif') no-repeat right top;
     color: #444;
 }
 
 .partyWindow .title strong {
     display: block;
     padding: 2px 15px 4px 6px;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/tab_blue21h_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/tab_blue21h_r.png") no-repeat right top;
     color: #fff;
     width: 227px;
     font-weight: bold;
@@ -8077,14 +8077,14 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 
 .btn_green21h {
     float: left;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_green21h_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_green21h_l.png") no-repeat left top;
     padding: 0 0 0 2px;
 }
 
 .btn_green21h a {
     display: block;
     padding: 2px 14px 4px 10px;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_green21h_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_green21h_r.png") no-repeat right top;
     color: White;
     font-family: verdana;
     font-weight: bold;
@@ -8092,23 +8092,23 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .btn_green21h:hover {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_green21h_over_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_green21h_over_l.png") no-repeat left top;
 }
 
 .btn_green21h:hover a {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_green21h_over_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_green21h_over_r.png") no-repeat right top;
 }
 
 .btn_red21h {
     float: left;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_red21h_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_red21h_l.png") no-repeat left top;
     padding: 0 0 0 2px;
 }
 
 .btn_red21h a {
     display: block;
     padding: 2px 14px 4px 10px;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_red21h_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_red21h_r.png") no-repeat right top;
     color: White;
     font-family: verdana;
     font-weight: bold;
@@ -8116,16 +8116,16 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .btn_red21h:hover {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_red21h_over_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_red21h_over_l.png") no-repeat left top;
 }
 
 .btn_red21h:hover a {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_red21h_over_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_red21h_over_r.png") no-repeat right top;
 }
 
 .btn_black21h {
     float: left;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_black21h_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_black21h_l.png") no-repeat left top;
     padding: 0 0 0 2px;
     color: White;
 }
@@ -8133,7 +8133,7 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 .btn_black21h a {
     display: block;
     padding: 2px 14px 4px 10px;
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_black21h_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_black21h_r.png") no-repeat right top;
     color: #FFF;
     font-family: verdana;
     font-weight: bold;
@@ -8141,11 +8141,11 @@ a.GamesGenre.DisabledFilter h3,a.GamesGenre.DisabledFilter:hover h3 {
 }
 
 .btn_black21h:hover {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_black21h_over_l.png") no-repeat left top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_black21h_over_l.png") no-repeat left top;
 }
 
 .btn_black21h:hover a {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/chat/btn_black21h_over_r.png") no-repeat right top;
+    background: url("https://ro11.nexusxv.com/images/chat/btn_black21h_over_r.png") no-repeat right top;
 }
 
 .main h1 {
@@ -8515,7 +8515,7 @@ dd {
 }
 
 .ABImageSelected {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/img-check.png) no-repeat;
+    background: transparent url(https://ro11.nexusxv.com/images/img-check.png) no-repeat;
     position: absolute;
     height: 35px;
     width: 33px;
@@ -8539,14 +8539,14 @@ dd {
 
 .ABPopUpHeader {
     height: 30px;
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg-gutter.png) repeat-x;
+    background: transparent url(https://ro11.nexusxv.com/images/bg-gutter.png) repeat-x;
     font: 9px Arial;
     color: #404040;
     text-decoration: none;
 }
 
 .CurvedBanner {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t1.png) no-repeat left top;
     display: inline-block;
     float: left;
     position: relative;
@@ -8560,7 +8560,7 @@ dd {
     margin: 0;
     top: 0;
     float: left;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_bkg_t2.png) no-repeat scroll right top transparent;
     display: inline-block;
     height: 28px;
     padding: 6px 0 0 4px;
@@ -8570,7 +8570,7 @@ dd {
 .HeaderBanner a {
     color: #fff;
     height: 18px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_blue18h.png) repeat-x;
     background-position: 0 0;
     margin: 0 5px;
     font-weight: bold;
@@ -8610,16 +8610,16 @@ dd {
 }
 
 .UnselectedAvatar {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg-character.png) no-repeat top center;
+    background: transparent url(https://ro11.nexusxv.com/images/bg-character.png) no-repeat top center;
 }
 
 .SelectedAvatar,.UnselectedAvatar:hover {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg-character.png) no-repeat center bottom;
+    background: transparent url(https://ro11.nexusxv.com/images/bg-character.png) no-repeat center bottom;
 }
 
 .ABPopUpFooter {
     height: 79px;
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg-gutter.png) repeat-x;
+    background: transparent url(https://ro11.nexusxv.com/images/bg-gutter.png) repeat-x;
     padding: 0 10px 0 10px;
 }
 
@@ -8663,11 +8663,11 @@ dd {
 }
 
 .ABDownloadButton {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn-download.png) no-repeat top center;
+    background: transparent url(https://ro11.nexusxv.com/images/btn-download.png) no-repeat top center;
 }
 
 .ABPlayButton {
-    background: transparent url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn-play.png) no-repeat top center;
+    background: transparent url(https://ro11.nexusxv.com/images/btn-play.png) no-repeat top center;
 }
 
 .ABPlayButton:hover,.ABDownloadButton:hover {
@@ -8734,7 +8734,7 @@ dd {
 }
 
 .FeaturedGameButtonABTest,.FeaturedGameButtonABTest:hover {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/buttons/playRoblox01.png);
+    background-image: url(https://ro11.nexusxv.com/images/buttons/playRoblox01.png);
     background-position: 0 0;
     background-repeat: no-repeat;
     position: absolute;
@@ -8989,7 +8989,7 @@ legend span {
 }
 
 .ShadowedStandardBox .Header {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/HeaderGradientW800.png) repeat-y top left;
+    background: url(https://ro11.nexusxv.com/images/HeaderGradientW800.png) repeat-y top left;
     text-align: center;
     color: White;
     height: 20px;
@@ -9014,7 +9014,7 @@ legend span {
 
 .Shadow {
     display: block;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/ShadowAlpha.png) no-repeat bottom right!important;
+    background: url(https://ro11.nexusxv.com/images/ShadowAlpha.png) no-repeat bottom right!important;
     background: #D3DEFF;
     height: 100%;
     _height: 3000px;
@@ -9328,7 +9328,7 @@ legend span {
     opacity: .8;
     filter: alpha(opacity=80);
     background-repeat: no-repeat;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tipsy.gif);
+    background-image: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tipsy.gif);
 }
 
 .tipsy-inner {
@@ -9588,71 +9588,71 @@ legend span {
 }
 
 #WhyJoin .MembershipBenefits .Benefit_MultiplePlaces {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/MultiplePlacesBullet.png);
+    background-image: url(https://ro11.nexusxv.com/images/MultiplePlacesBullet.png);
 }
 
 #WhyJoin .MembershipBenefits .Benefit_RobuxAllowance {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/AllowanceBullet.png);
+    background-image: url(https://ro11.nexusxv.com/images/AllowanceBullet.png);
 }
 
 #WhyJoin .MembershipBenefits .Benefit_SellContent {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/SellBullet.png);
+    background-image: url(https://ro11.nexusxv.com/images/SellBullet.png);
 }
 
 #WhyJoin .MembershipBenefits .Benefit_SuppressAds {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/AdSuppressionBullet.png);
+    background-image: url(https://ro11.nexusxv.com/images/AdSuppressionBullet.png);
 }
 
 #WhyJoin .MembershipBenefits .Benefit_ExclusiveHat {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/HardHatBullet.png);
+    background-image: url(https://ro11.nexusxv.com/images/HardHatBullet.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_OwnPlace {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletHouse.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletHouse.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_GetTix {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletTreasure.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletTreasure.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_BuyStuff {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletShoppingBag.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletShoppingBag.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_CustomizeGuy {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletWizardHat.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletWizardHat.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Username {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletStar.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletStar.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Forums {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletScript.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletScript.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Stats {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletStats.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletStats.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Comments {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletPencil.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletPencil.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Badges {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletBadges.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletBadges.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_Friends {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletFriends.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletFriends.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_WeRock {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletCreative.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletCreative.png);
 }
 
 #WhyJoin #MembershipBenefits #SignupBenefit_OhYeahItsFree {
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/JoinBulletHappy.png);
+    background-image: url(https://ro11.nexusxv.com/images/JoinBulletHappy.png);
 }
 
 #SpecialMembershipOption {
@@ -10019,7 +10019,7 @@ legend span {
     display: inline-block;
     width: 205px;
     height: 44px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/buildersClubPage_buyRobux_44px.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/buildersClubPage_buyRobux_44px.png) no-repeat;
 }
 
 .BuyRobuxBtn:hover {
@@ -10959,49 +10959,49 @@ legend span {
 .tab_white_31h_container .ajax__tab_header {
     font-family: verdana,tahoma,helvetica;
     font-size: 11px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-line.gif) repeat-x bottom;
+    background: url(https://ro11.nexusxv.com/images/tab-line.gif) repeat-x bottom;
 }
 
 .tab_white_31h_container .ajax__tab_outer {
     margin: 0;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-right.gif) no-repeat right;
+    background: url(https://ro11.nexusxv.com/images/tab-right.gif) no-repeat right;
     height: 21px;
 }
 
 .tab_white_31h_container .ajax__tab_inner {
     padding-left: 3px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/tab-left.gif) no-repeat;
 }
 
 .tab_white_31h_container .ajax__tab_tab {
     height: 13px;
     padding: 4px;
     margin: 0;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/tab.gif) repeat-x;
 }
 
 .tab_white_31h_container .ajax__tab_hover .ajax__tab_outer {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-hover-right.gif) no-repeat right;
+    background: url(https://ro11.nexusxv.com/images/tab-hover-right.gif) no-repeat right;
 }
 
 .tab_white_31h_container .ajax__tab_hover .ajax__tab_inner {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-hover-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/tab-hover-left.gif) no-repeat;
 }
 
 .tab_white_31h_container .ajax__tab_hover .ajax__tab_tab {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-hover.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/tab-hover.gif) repeat-x;
 }
 
 .tab_white_31h_container .ajax__tab_active .ajax__tab_outer {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-active-right.gif) no-repeat right;
+    background: url(https://ro11.nexusxv.com/images/tab-active-right.gif) no-repeat right;
 }
 
 .tab_white_31h_container .ajax__tab_active .ajax__tab_inner {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-active-left.gif) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/tab-active-left.gif) no-repeat;
 }
 
 .tab_white_31h_container .ajax__tab_active .ajax__tab_tab {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/tab-active.gif) repeat-x;
+    background: url(https://ro11.nexusxv.com/images/tab-active.gif) repeat-x;
 }
 
 .tab_white_31h_container .ajax__tab_body {
@@ -11019,7 +11019,7 @@ legend span {
 
 .GreenButton {
     height: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn_green_30h_t1.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/btn_green_30h_t1.png) no-repeat;
     display: inline-block;
     font-family: Arial,Helvetica,Sans-Serif;
     font-weight: bold;
@@ -11030,7 +11030,7 @@ legend span {
 
 .GreenButton span {
     height: 23px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn_green_30h_t2.png) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/images/btn_green_30h_t2.png) no-repeat top right;
     margin: 0 0 0 4px;
     display: block;
     padding: 7px 12px 0 5px;
@@ -11056,7 +11056,7 @@ legend span {
 
 .RedButton {
     height: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn_red_30h_t1.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/btn_red_30h_t1.png) no-repeat;
     display: inline-block;
     font-family: Arial,Helvetica,Sans-Serif;
     font-weight: bold;
@@ -11067,7 +11067,7 @@ legend span {
 
 .RedButton span {
     height: 23px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/btn_red_30h_t2.png) no-repeat top right;
+    background: url(https://ro11.nexusxv.com/images/btn_red_30h_t2.png) no-repeat top right;
     margin: 0 0 0 4px;
     display: block;
     padding: 7px 12px 0 5px;
@@ -11191,7 +11191,7 @@ legend span {
 
 .SkinnyRightArrow {
     cursor: pointer;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_skinny55h_right.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow_skinny55h_right.png) no-repeat;
     width: 12px;
     height: 55px;
     display: inline-block;
@@ -11203,7 +11203,7 @@ legend span {
 }
 
 .SkinnyRightArrowDisabled {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_skinny55h_right.png) no-repeat 0 -110px;
+    background: url(https://ro11.nexusxv.com/images/arrow_skinny55h_right.png) no-repeat 0 -110px;
     width: 12px;
     height: 55px;
     display: inline-block;
@@ -11212,7 +11212,7 @@ legend span {
 
 .SkinnyLeftArrow {
     cursor: pointer;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_skinny55h_left.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow_skinny55h_left.png) no-repeat;
     width: 12px;
     height: 55px;
     display: inline-block;
@@ -11224,7 +11224,7 @@ legend span {
 }
 
 .SkinnyLeftArrowDisabled {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_skinny55h_left.png) no-repeat 0 -110px;
+    background: url(https://ro11.nexusxv.com/images/arrow_skinny55h_left.png) no-repeat 0 -110px;
     width: 12px;
     height: 55px;
     display: inline-block;
@@ -11233,7 +11233,7 @@ legend span {
 
 .BlueLeftArrow {
     cursor: pointer;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_36px_left.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow_36px_left.png) no-repeat;
     width: 36px;
     height: 36px;
     display: inline-block;
@@ -11241,12 +11241,12 @@ legend span {
     *zoom:1;}
 
 .BlueLeftArrow:hover {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow36px_leftOn.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow36px_leftOn.png) no-repeat;
 }
 
 .BlueRightArrow {
     cursor: pointer;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow_36px_right.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow_36px_right.png) no-repeat;
     width: 36px;
     height: 36px;
     display: inline-block;
@@ -11254,11 +11254,11 @@ legend span {
     *zoom:1;}
 
 .BlueRightArrow:hover {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/arrow36px_rightOn.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/arrow36px_rightOn.png) no-repeat;
 }
 
 .BCHat {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/Games/gamesPage_bcHelmet.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/Games/gamesPage_bcHelmet.png) no-repeat;
     width: 35px;
     height: 29px;
     display: inline-block;
@@ -11287,7 +11287,7 @@ legend span {
 .notificationBoxIE {
     display: inline-block;
     color: #fff;
-    background-image: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/bg-notifications.png);
+    background-image: url(https://ro11.nexusxv.com/images/bg-notifications.png);
     background-repeat: repeat-x;
     background-position: left top;
     min-width: 24px;
@@ -11389,22 +11389,22 @@ legend span {
 }
 
 .PlayButton {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/games/playBtn_off.png');
+    background-image: url('https://ro11.nexusxv.com/images/games/playBtn_off.png');
     background-repeat: no-repeat;
 }
 
 .BuildButton {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/games/buildBtn_off.png');
+    background-image: url('https://ro11.nexusxv.com/images/games/buildBtn_off.png');
     background-repeat: no-repeat;
 }
 
 .PlayButton:hover,.PlayButtonSelected {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/games/playBtn_on.png');
+    background-image: url('https://ro11.nexusxv.com/images/games/playBtn_on.png');
     background-repeat: no-repeat;
 }
 
 .BuildButton:hover,.BuildButtonSelected {
-    background-image: url('/web/20110828182358im_/https://ro11.nexusxv.com/images/games/buildBtn_on.png');
+    background-image: url('https://ro11.nexusxv.com/images/games/buildBtn_on.png');
     background-repeat: no-repeat;
 }
 
@@ -11470,7 +11470,7 @@ legend span {
 }
 
 .ReportAbuse .AbuseButton a:hover {
-    background: url("/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/abuse.png") no-repeat scroll 0 2px transparent;
+    background: url("https://ro11.nexusxv.com/images/cssspecific/rbx2/abuse.png") no-repeat scroll 0 2px transparent;
     color: #F00;
 }
 
@@ -11485,13 +11485,13 @@ legend span {
 .MultiplayerVisit,.MultiplayerVisitDisabled {
     width: 212px;
     height: 54px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_play_54h.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_play_54h.png);
 }
 
 .MultiplayerVisitHover {
     width: 212px;
     height: 54px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_play_54h.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/btn_play_54h.png);
     background-position: 0 54px;
 }
 
@@ -11539,34 +11539,34 @@ legend span {
 }
 
 .iPublic,.iUnlocked {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_public.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_public.png);
 }
 
 .iLocked {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_public.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_public.png);
     background-position: -20px;
 }
 
 .CopyLockedIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_locked.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_locked.png);
 }
 
 .SharedIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_locked.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_locked.png);
     background-position: -20px;
 }
 
 .AllGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
 }
 
 .GenreGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
     background-position: 0 -20px;
 }
 
 .NoGearIcon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/icon_gear.png);
     background-position: 0 -40px;
 }
 
@@ -11626,7 +11626,7 @@ legend span {
 }
 
 .subMenu {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/topNav_black.png);
+    background: url(https://ro11.nexusxv.com/images/topNav_black.png);
     width: 900px;
     height: 30px;
     border: none;
@@ -11658,7 +11658,7 @@ legend span {
 }
 
 .subMenu>ul>li:hover {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/topNav_black.png);
+    background: url(https://ro11.nexusxv.com/images/topNav_black.png);
     background-position: 0 30px;
 }
 
@@ -11756,7 +11756,7 @@ legend span {
     border: none;
     margin-left: 0;
     margin-right: 0;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_sign.png) 0 0;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_sign.png) 0 0;
     height: 78px;
 }
 
@@ -11764,7 +11764,7 @@ legend span {
     position: absolute;
     width: 43px;
     padding-left: 18px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/head_infobox_icons.png) no-repeat 0 0;
 }
 
 .AlertSpace a:hover,#Header .AlertSpace a:active {
@@ -11862,7 +11862,7 @@ div.tickets_icon {
 #Header .Navigation {
     width: 900px;
     height: 30px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_blue.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_blue.png);
     background-position: 0 0;
     text-align: center;
     line-height: 20px;
@@ -11883,7 +11883,7 @@ div.tickets_icon {
 }
 
 .Navigation li:hover {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_blue.png);
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_blue.png);
     background-position: 0 30px;
 }
 
@@ -11920,7 +11920,7 @@ div.tickets_icon {
 .StandardBox {
     padding: 5px;
     margin-bottom: 8px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
     border: 1px solid #aaa;
     z-index: 0;
 }
@@ -11930,7 +11930,7 @@ div.tickets_icon {
     padding: 0 7px 0 5px;
     text-align: left;
     z-index: 2;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;
     font-family: Arial,Helvetica,sans-serif;
     font-size: 20px;
     font-weight: bold;
@@ -11939,7 +11939,7 @@ div.tickets_icon {
 }
 
 .StandardBoxHeaderGray {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_gray_33h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_gray_33h_t1.png) no-repeat left top;
 }
 
 .StandardBoxHeader span,.StandardBoxHeaderGray span {
@@ -11947,16 +11947,16 @@ div.tickets_icon {
     width: 100%;
     height: 29px;
     padding: 5px 5px 0 2px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;
     overflow: hidden;
 }
 
 .StandardBoxHeaderGray span {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_gray_33h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_gray_33h_t2.png) no-repeat right top;
 }
 
 .StandardTabWhite {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_26h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_26h_t1.png) no-repeat left top;
     padding: 0 4px;
     float: none;
     text-align: left;
@@ -11969,7 +11969,7 @@ div.tickets_icon {
     height: 26px;
     padding: 5px 5px 0 9px;
     *padding-right: 14px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_26h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_26h_t2.png) no-repeat right top;
     font-family: Arial,Helvetica,sans-serif;
     font-size: 14px;
     color: #000;
@@ -11987,7 +11987,7 @@ div.tickets_icon {
 
 .StandardTabGray,.StandardTabGrayActive {
     position: relative;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
     background-position: left 0;
     height: 31px;
     padding: 0;
@@ -11997,7 +11997,7 @@ div.tickets_icon {
 }
 
 .StandardTabGray span,.StandardTabGrayActive span {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
     background-position: right 0;
     height: 25px;
     padding: 6px 16px 0 8px;
@@ -12023,7 +12023,7 @@ div.tickets_icon {
 
 .StandardTabGray:hover {
     position: relative;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
     background-position: left -31px;
     height: 31px;
     padding: 0;
@@ -12033,7 +12033,7 @@ div.tickets_icon {
 }
 
 .StandardTabGray span:hover {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
     background-position: right -31px;
     height: 25px;
     padding: 6px 16px 0 8px;
@@ -12049,7 +12049,7 @@ div.tickets_icon {
     position: relative;
     top: -2px;
     padding: 8px 5px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
     border: 1px solid #aaa;
 }
 
@@ -12064,14 +12064,14 @@ div.tickets_icon {
 
 .tab_white_31h_container .ajax__tab_inner {
     position: relative;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
     height: 31px;
     padding-left: 0;
     z-index: 2;
 }
 
 .tab_white_31h_container .ajax__tab_header .ajax__tab_tab {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
     height: 25px;
     padding: 6px 16px 0 8px;
     margin: 0 0 0 4px;
@@ -12084,7 +12084,7 @@ div.tickets_icon {
 
 .tab_white_31h_container .ajax__tab_hover .ajax__tab_inner {
     position: relative;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
     background-position: left -31px;
     height: 31px;
     padding-left: 0;
@@ -12092,7 +12092,7 @@ div.tickets_icon {
 }
 
 .tab_white_31h_container .ajax__tab_hover .ajax__tab_tab {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
     background-position: right -31px;
     height: 25px;
     padding: 6px 16px 0 8px;
@@ -12106,7 +12106,7 @@ div.tickets_icon {
 
 .tab_white_31h_container .ajax__tab_active .ajax__tab_inner {
     position: relative;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t1.png) no-repeat left top;
     background-position: left -62px;
     height: 31px;
     padding-left: 0;
@@ -12114,7 +12114,7 @@ div.tickets_icon {
 }
 
 .tab_white_31h_container .ajax__tab_active .ajax__tab_tab {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_white_31h_t2.png) no-repeat right top;
     background-position: right -62px;
     height: 25px;
     padding: 6px 16px 0 8px;
@@ -12125,7 +12125,7 @@ div.tickets_icon {
     position: relative;
     top: -2px;
     padding: 8px 5px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
     border: 1px solid #aaa;
 }
 
@@ -12196,7 +12196,7 @@ div.rbx2only {
     padding: 0 7px 0 5px;
     text-align: left;
     z-index: 2;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t1.png) no-repeat left top;
     font-family: Arial,Helvetica,sans-serif;
     font-size: 20px;
     font-weight: bold;
@@ -12207,7 +12207,7 @@ div.rbx2only {
     display: block;
     width: 100%;
     height: 29px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/tab_black_33h_t2.png) no-repeat right top;
     overflow: hidden;
     height: 26px;
     padding: 7px 4px 0 3px;
@@ -12216,12 +12216,12 @@ div.rbx2only {
 .ShadowedStandardBox .Content {
     padding: 5px;
     margin-bottom: 8px;
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/standardBox_01_bkg.png) top repeat-x #fff;
     border: 1px solid #aaa;
 }
 
 a.rss_icon {
-    background: url(/web/20110828182358im_/https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_rss.png) no-repeat;
+    background: url(https://ro11.nexusxv.com/images/cssspecific/rbx2/topNav_rss.png) no-repeat;
 }
 
 .Column1d .StandardTabWhite,.Column2d .StandardTabWhite {
